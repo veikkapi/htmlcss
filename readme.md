@@ -71,6 +71,6 @@ Tehdyt tehtävät:
 - Tehtävä 2 (3p)
 - Tehtävä 3 (7p)
 
-**Yhteensä 11p**
+**Yhteensä 12p**
 
 ---
