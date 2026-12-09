@@ -32,6 +32,8 @@ Tehdyt tehtävät:
 
 **Yhteensä 10p**
 
+---
+
 ### JS-moduuli 4
 
 [Linkki JS-moduulin 4 kansiooni users.metropolia.fi-palvelussa](https://users.metropolia.fi/~veikkapi/js4-folder)
@@ -45,3 +47,30 @@ Tehdyt tehtävät:
 - Tehtävä 8 (4p)
 
 **Yhteensä 12p**
+
+---
+
+### Python Flask -palvelin
+
+Tehdyt tehtävät:
+
+- Tehtävä 1 (4p)
+- Tehtävä 2 (8p)
+
+**Yhteensä 12p**
+
+---
+
+### JS-moduuli 5
+
+[Linkki JS-moduulin 5 kansiooni users.metropolia.fi-palvelussa](https://users.metropolia.fi/~veikkapi/js5-folder)
+
+Tehdyt tehtävät:
+
+- Tehtävä 1 (2p)
+- Tehtävä 2 (3p)
+- Tehtävä 3 (7p)
+
+**Yhteensä 11p**
+
+---
