@@ -2,11 +2,11 @@
 
 ## Ohjelmisto 2 -ohjelmointitehtävät
 
-Webdiskissä esiintyi ongelmia, joten siirsin kaikki tehtäväni GitHub Pagesiin.
+Webdiskissä esiintyi ongelmia, joten siirsin kaikki tehtäväni [GitHub Pagesiin](https://veikkapi.github.io/htmlcss/).
 Linkit ovat nyt päivitetty ja pitäisi toimia suoraan klikkaamalla tai kopioimalla.
 
-Sivusto tehtävän palautus Omassa, klikattava linkki löytyy myös index.html sisältä.
-Tulokset löytyvät contact.html sisältä.
+Sivusto tehtävän palautus Omassa, klikattava linkki löytyy myös index.html sisältä tai klikkaamalla [tästä](https://veikkapi.github.io/htmlcss/sivustoteht%C3%A4v%C3%A4/index.html).
+Tulokset löytyvät contact.html sisältä tai klikkaamalla [tästä](https://veikkapi.github.io/htmlcss/sivustoteht%C3%A4v%C3%A4/tulokset.html).
 
 ### JS-moduulit 1 ja 2
 
