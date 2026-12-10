@@ -2,12 +2,37 @@
 <html lang="fi">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="CompanyX home page." />
+    <title>Home | CompanyX</title>
     <link rel="stylesheet" href="style.css" />
-    <title>Company X</title>
   </head>
   <body>
-    <h1>Company X</h1>
-
-    
+    <div class="wrapper">
+      <header>
+        <a class="logo" href="home.html">CompanyX</a>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="home.html" aria-current="page">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+        <h1>CompanyX</h1>
+        <img
+          class="wide-img"
+          src="img/home.png"
+          alt="kotisivu kuva"
+          width="900"
+          height="300"
+        />
+        <p class="lead">
+          Kuva: The Wild Hunt of Odin (1872) by Peter Nicolai Arbo<br />
+          Joo moro miten menee vierailija täs mun nettisivu. Itel positiivinen fiilis, et sain tän tehtyä. 
+        </p>
+      </main>
+    </div>
   </body>
 </html>

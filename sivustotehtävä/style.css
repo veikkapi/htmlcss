@@ -1,18 +1,195 @@
-head {
-    background-color: #f2f2f2;
-    padding: 20px;
-    text-align: center;
+@font-face {
+  font-family: "Lexend";
+  src: url("fonts/lexend-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --ink: #301717;
+  --bar: #e7dbdb25;
+  --paper: #f3eeee00;
+  --accent: #972a2a;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
-    background-color: #f9f7f7;
-    margin: 20px;
-    padding: 20px;
+  margin: 0;
+  font-family: "Lexend", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
 }
 
-p {
-    font-family: ipsum;
-    font-size: 20px;
-    line-height: 1.5;
+.wrapper {
+  max-width: 960px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background:  
+    linear-gradient(#797575, var(--paper) 80%);
 }
 
+/* Header and navigation */
+header {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  background: var(--bar);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  width: 200px;
+  padding: 1.25rem 1.5rem;
+  background: var(--ink);
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  gap: 1rem;
+  height: 100%;
+  margin: 0;
+  padding: 0 1rem;
+  list-style: none;
+}
+
+nav li {
+  display: flex;
+}
+
+nav a {
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  font-weight: 700;
+  box-shadow: inset 0 -4px 0 var(--accent);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Content */
+main {
+  padding: 2rem 2rem 4rem;
+}
+
+h1 {
+  margin: 3rem 0 1.5rem;
+  text-align: center;
+  font-size: 2.5rem;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.wide-img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  background: #333333;
+}
+
+.lead {
+  max-width: 65ch;
+  margin: 1.5rem auto 0;
+  text-align: center;
+}
+
+/* Products */
+.products .lead {
+  margin: 1rem 0 2rem;
+  text-align: left;
+  max-width: none;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.card {
+  padding: 1.5rem;
+  background: var(--bar);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background: #333333;
+}
+
+.card figcaption {
+  margin: 0.25rem 0 1rem;
+  font-size: 0.875rem;
+  font-style: italic;
+  color: #5f4a4a;
+}
+
+.card p {
+  margin: 0;
+}
+
+/* Contact */
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.contact h1 {
+  grid-column: 1 / -1;
+  margin: 0;
+  text-align: left;
+}
+
+address {
+  font-style: italic;
+}
+
+address strong {
+  font-style: italic;
+}
+
+address a {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.map {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  background: #333333;
+}
