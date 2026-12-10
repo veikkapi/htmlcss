@@ -5,9 +5,12 @@
 Webdisk lakkasi toimimasta minulta, joten siirsin kaikki tehtäväni GitHub Pagesiin.
 Linkit ovat nyt päivitetty ja pitäisi toimia.
 
+Sivusto tehtävän palautus Omassa, klikattava linkki löytyy myös index.html sisältä.
+Tulokset löytyvät contact.html sisältä.
+
 ### JS-moduulit 1 ja 2
 
-[Linkki JS-moduulin 1 kansiooni GitHub -pages](https://users.metropolia.fi/~veikkapi/js1+2-folder)
+[Linkki JS-moduulin 1 kansiooni GitHub Pages -palvelussa](https://users.metropolia.fi/~veikkapi/js1+2-folder)
 
 Tehdyt tehtävät:
 
@@ -23,7 +26,7 @@ Tehdyt tehtävät:
 
 ### JS-moduuli 3
 
-[Linkki JS-moduulin 3 kansiooni github -pages](https://users.metropolia.fi/~veikkapi/js3-folder)
+[Linkki JS-moduulin 3 kansiooni GitHub Pages -palvelussa](https://users.metropolia.fi/~veikkapi/js3-folder)
 
 Tehdyt tehtävät:
 
@@ -39,7 +42,7 @@ Tehdyt tehtävät:
 
 ### JS-moduuli 4
 
-[Linkki JS-moduulin 4 kansiooni github pages -palvelussa](https://users.metropolia.fi/~veikkapi/js4-folder)
+[Linkki JS-moduulin 4 kansiooni GitHub Pages -palvelussa](https://users.metropolia.fi/~veikkapi/js4-folder)
 
 Tehdyt tehtävät:
 
@@ -66,7 +69,7 @@ Tehdyt tehtävät:
 
 ### JS-moduuli 5
 
-[Linkki JS-moduulin 5 kansiooni github pages -palvelussa](https://users.metropolia.fi/~veikkapi/js5-folder)
+[Linkki JS-moduulin 5 kansiooni GitHub Pages -palvelussa](https://users.metropolia.fi/~veikkapi/js5-folder)
 
 Tehdyt tehtävät:
 
