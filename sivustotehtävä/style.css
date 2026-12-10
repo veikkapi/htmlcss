@@ -1,10 +1,12 @@
+/* fontti */
 @font-face {
   font-family: "Lexend";
-  src: url("fonts/lexend-latin-400-normal.woff2") format("woff2");
-  font-weight: 400;
+  src: url("fonts/lexend-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
   font-display: swap;
 }
 
+/* värit */
 :root {
   --ink: #301717;
   --bar: #e7dbdb25;
@@ -17,8 +19,8 @@
 }
 
 body {
-  margin: 0;
   font-family: "Lexend", Arial, sans-serif;
+  margin: 0;
   line-height: 1.6;
   color: var(--ink);
   background: var(--paper);
@@ -32,7 +34,7 @@ body {
     linear-gradient(#797575, var(--paper) 80%);
 }
 
-/* Header and navigation */
+/* navigaatio */
 header {
   display: flex;
   align-items: stretch;
@@ -83,7 +85,7 @@ a:focus-visible {
   outline-offset: 2px;
 }
 
-/* Content */
+/* kontsa */
 main {
   padding: 2rem 2rem 4rem;
 }
@@ -122,7 +124,7 @@ h2 {
   text-align: center;
 }
 
-/* Products */
+/* tuotteet */
 .products .lead {
   margin: 1rem 0 2rem;
   text-align: left;
@@ -159,7 +161,7 @@ h2 {
   margin: 0;
 }
 
-/* Contact */
+/* kontakti */
 .contact {
   display: grid;
   grid-template-columns: 1fr 2fr;
